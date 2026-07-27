@@ -13,7 +13,7 @@
 
 #### 持续整理 AI 工具、社交媒体营销、跨境电商、广告投放、指纹浏览器、海外网络、支付工具与开发资源，方便快速找工具、比功能、做同域 SEO 沉淀。
 
-### 导航网站: [https://awnav.com/ad-marketing/](https://awnav.com/ad-marketing/)
+### 收藏导航网站: [https://awnav.com/ad-marketing/](https://awnav.com/ad-marketing/) 如果觉得对您有用的话请点点star
 
 </div>
 
@@ -937,5 +937,3 @@
 ## 说明
 
 - 本文档内容来源于 [https://awnav.com/ad-marketing/](https://awnav.com/ad-marketing/) 当前导航数据导出。
-- 表格中的官网链接优先使用每个详情页里的访问官网地址。
-- 如果某条没有抓到官网地址，则回退到原始来源链接。
