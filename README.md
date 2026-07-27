@@ -1,7 +1,7 @@
 <!--
  * @Description:
  * @telegram: awnav.com
- **關鍵字：**
+ **关键词：**
 出海广告营销导航, AI工具导航, 社交媒体营销工具, 跨境电商工具, 广告投放工具, Facebook广告工具, Google广告工具, 指纹浏览器, 海外支付工具, 海外接码平台, 海外网络工具, 内容制作工具, SEO工具导航, 独立站运营工具, 跨境服务平台
 
 **Description：**
@@ -14,10 +14,10 @@
 #### 持续整理 AI 工具、社交媒体营销、跨境电商、广告投放、指纹浏览器、海外网络、支付工具与开发资源，方便快速找工具、比功能、做同域 SEO 沉淀。
 
 ### 导航网站: [https://awnav.com/ad-marketing/](https://awnav.com/ad-marketing/)
+
 </div>
 
-
-# 目錄
+## 目录
 
 - [OpenClaw](#openclaw)
 - [AI工具](#ai工具)
@@ -41,7 +41,7 @@
 
 ## OpenClaw
 
-| ???? | ???? | ???? |
+| 平台名称 | 官网链接 | 功能特点 |
 | --- | --- | --- |
 | OpenClaw | [https://openclaw.ai](https://openclaw.ai) | 开源个人AI助手运行时，连接消息平台执行真实任务，GitHub 290K+ stars |
 | KimiClaw | [https://www.kimi.com/bot](https://www.kimi.com/bot) | 月之暗面推出的云端OpenClaw，基于Kimi K2.5，5000+技能，40GB云存储，免配置 |
@@ -69,7 +69,7 @@
 
 ## AI工具
 
-| ???? | ???? | ???? |
+| 平台名称 | 官网链接 | 功能特点 |
 | --- | --- | --- |
 | Cursor | [https://www.cursor.so](https://www.cursor.so) | 和openai合作的AI编程工具 |
 | ChatGPT | [https://openai.com/blog/chatgpt](https://openai.com/blog/chatgpt) | 一款功能强大且易于使用的聊天机器人 |
@@ -150,7 +150,7 @@
 
 ## 社交媒体
 
-| ???? | ???? | ???? |
+| 平台名称 | 官网链接 | 功能特点 |
 | --- | --- | --- |
 | Accfarm | [https://accfarm.com](https://accfarm.com) | Verified Social Media Accounts for Sale |
 | Yoyofans | [https://yoyofans.co](https://yoyofans.co) | YOYO社交媒體推廣平台 /24小時自动增加粉丝觀看流量 |
@@ -206,7 +206,7 @@
 
 ## 跨境电商
 
-| ???? | ???? | ???? |
+| 平台名称 | 官网链接 | 功能特点 |
 | --- | --- | --- |
 | Slickdeals | [https://slickdeals.net](https://slickdeals.net) | 一个强大的在线购物网站 |
 | 速卖通 | [https://www.aliexpress.com](https://www.aliexpress.com) | 全球速卖通 AliExpress 是中国最大的跨境出口B2C平台,同时也是在俄罗斯、西班牙排名第一的电商网站 |
@@ -251,7 +251,7 @@
 
 ## 营销推广
 
-| ???? | ???? | ???? |
+| 平台名称 | 官网链接 | 功能特点 |
 | --- | --- | --- |
 | Mailchimp | [https://mailchimp.com](https://mailchimp.com) | 集成订阅名单管理，邮件制作，邮件发送功能 |
 | Buzzsumo | [https://buzzsumo.com](https://buzzsumo.com) | 可以查看哪些内容被哪个平台分享最多，也可以挖掘红人 |
@@ -303,7 +303,7 @@
 
 ## Facebook
 
-| ???? | ???? | ???? |
+| 平台名称 | 官网链接 | 功能特点 |
 | --- | --- | --- |
 | Adobe Spark | [https://www.adobe.com/tw/express/create/advertisement/facebook](https://www.adobe.com/tw/express/create/advertisement/facebook) | Adobe Spark线上免费Facebook广告素材设计 |
 | FB安全验证无法登录 | [https://www.facebook.com/help/147926301947841](https://www.facebook.com/help/147926301947841) | Facebook个人号出现安全验证无法登录 |
@@ -347,7 +347,7 @@
 
 ## Google
 
-| ???? | ???? | ???? |
+| 平台名称 | 官网链接 | 功能特点 |
 | --- | --- | --- |
 | 谷歌产品中心 | [https://about.google/intl/zh-CN/products](https://about.google/intl/zh-CN/products) | 谷歌产品中心 |
 | EmailDrop | [https://chrome.google.com/webstore/detail/emaildrop-extract-emails/peilgijmhiocdmdeglhiljipigamfbjh?hl=en](https://chrome.google.com/webstore/detail/emaildrop-extract-emails/peilgijmhiocdmdeglhiljipigamfbjh?hl=en) | 谷歌插件，采集Facebook/Ins/Linkedln上的用户邮箱 |
@@ -393,7 +393,7 @@
 
 ## 广告工具
 
-| ???? | ???? | ???? |
+| 平台名称 | 官网链接 | 功能特点 |
 | --- | --- | --- |
 | Ttraffic Armor | [https://trafficarmor.com](https://trafficarmor.com) | 推荐Cloak工具，按触发次数收费，上手比较简单 |
 | 网站信用评估 | [https://www.scamdoc.com/?__cf_chl_rt_tk=0jUOEwSA0uXzQU9tvAks9YEKdL7VG6G.HsEJDULG28o-1692974121-0-gaNycGzNDFA](https://www.scamdoc.com/?__cf_chl_rt_tk=0jUOEwSA0uXzQU9tvAks9YEKdL7VG6G.HsEJDULG28o-1692974121-0-gaNycGzNDFA) | scamdoc.网站信用等级评估 |
@@ -439,7 +439,7 @@
 
 ## 指纹浏览器
 
-| ???? | ???? | ???? |
+| 平台名称 | 官网链接 | 功能特点 |
 | --- | --- | --- |
 | AdsPower浏览器 | [https://www.adspower.net](https://www.adspower.net) | 全球领先的多账号管理浏览器，支持团队协作 |
 | VMlogin浏览器 | [https://vmlogin.cc](https://vmlogin.cc) | 国内功能最强的虚拟多登防关联超级浏览器 |
@@ -461,7 +461,7 @@
 
 ## 海外网络
 
-| ???? | ???? | ???? |
+| 平台名称 | 官网链接 | 功能特点 |
 | --- | --- | --- |
 | BT宝塔 | [https://www.bt.cn/new/index.html](https://www.bt.cn/new/index.html) | BT宝塔面板，简单好用的运维面板管理工具 |
 | Quickq | [https://quickq.io](https://quickq.io) | 高速稳定的网络加速工具,安全访问全球网络 |
@@ -530,7 +530,7 @@
 
 ## 海外接码
 
-| ???? | ???? | ???? |
+| 平台名称 | 官网链接 | 功能特点 |
 | --- | --- | --- |
 | Ins用户名生成器 | [https://instausername.com](https://instausername.com) | Ins用户名生成器，还可查名字是否被占用 |
 | Sms-Activate | [https://sms-activate.ru/](https://sms-activate.ru/) | $1起充，提供50多个国家的虚拟号码让您接收短信和来电 |
@@ -570,7 +570,7 @@
 
 ## 海外支付
 
-| ???? | ???? | ???? |
+| 平台名称 | 官网链接 | 功能特点 |
 | --- | --- | --- |
 | Paypal | [https://www.paypal.com](https://www.paypal.com) | 跨境支付龙头老大 |
 | 全球付 | [https://www.globalcash.hk](https://www.globalcash.hk) | 0费用轻松申请，国际在线购物新体验 |
@@ -605,7 +605,7 @@
 
 ## 数字货币
 
-| ???? | ???? | ???? |
+| 平台名称 | 官网链接 | 功能特点 |
 | --- | --- | --- |
 | ChainSecurity | [https://chainsecurity.com](https://chainsecurity.com) | 智能合约的安全性扫描 |
 | SCSA | [https://www.smartcontractsecurityalliance.com](https://www.smartcontractsecurityalliance.com) | Smart Contract Security Alliance,智能合约安全联盟 |
@@ -628,7 +628,7 @@
 
 ## 内容制作
 
-| ???? | ???? | ???? |
+| 平台名称 | 官网链接 | 功能特点 |
 | --- | --- | --- |
 | 敏感词处理工具 | [https://igfonts.io](https://igfonts.io) | FB、Google广告时处理敏感词 |
 | Amzpromoter | [https://landingpagepromoter.com](https://landingpagepromoter.com) | Amzpromoter是一款非常高效的亚马逊Landing Page制作工具和站外推广引流工具 |
@@ -687,7 +687,7 @@
 
 ## 实用工具
 
-| ???? | ???? | ???? |
+| 平台名称 | 官网链接 | 功能特点 |
 | --- | --- | --- |
 | IP CHECK | [https://ipcheck.im/#/check](https://ipcheck.im/#/check) | 免费检测IP地址，免费检测IP连通性 |
 | 在线工具箱 | [http://www.atoolbox.net](http://www.atoolbox.net) | 一个工具箱，好用的在线工具都在这里 |
@@ -750,7 +750,7 @@
 
 ## 跨境资讯
 
-| ???? | ???? | ???? |
+| 平台名称 | 官网链接 | 功能特点 |
 | --- | --- | --- |
 | CJ Affiliate | [https://www.cj.com](https://www.cj.com) | CJ广告联盟，这是世界上最大规模，最有实力的综合类广告联盟 |
 | 广告中国 | [https://www.advertcn.com](https://www.advertcn.com) | 中国顶尖的联属网络营销广告论坛 |
@@ -807,7 +807,7 @@
 
 ## 开发工具
 
-| ???? | ???? | ???? |
+| 平台名称 | 官网链接 | 功能特点 |
 | --- | --- | --- |
 | ITPUB | [http://www.itpub.net](http://www.itpub.net) | 中国一家知名的IT技术社区 |
 | 看雪论坛 | [https://www.kanxue.com](https://www.kanxue.com) | 看雪论坛是个软件安全技术交流场所，为安全技术爱好者提供一个技术交流平台和资源。从单一版块『软件调试论坛』，发展到以软件安全技术为主题多个版块的综合论坛。 |
@@ -843,7 +843,7 @@
 
 ## 引流工具
 
-| ???? | ???? | ???? |
+| 平台名称 | 官网链接 | 功能特点 |
 | --- | --- | --- |
 | 蓝光云 | [http://www.lgair.cn](http://www.lgair.cn) | 云端虚拟手机24小时在线 性能强悍，稳定性高 |
 | 008k神器 | [https://www.008shenqi.com](https://www.008shenqi.com) | 这是一款功能强大的安卓手机设备清理软件，只要是系统4.0.3以上的手机都可以随意清理。 |
@@ -873,7 +873,7 @@
 
 ## 跨境服务
 
-| ???? | ???? | ???? |
+| 平台名称 | 官网链接 | 功能特点 |
 | --- | --- | --- |
 | 飞书互动 | [https://www.meetsocial.cn](https://www.meetsocial.cn) | Facebook官方授权代理商 |
 | 芒果店长ERP | [https://www.mangoerp.com](https://www.mangoerp.com) | 芒果店长ERP |
@@ -934,8 +934,8 @@
 | OpenX | [https://www.openx.com](https://www.openx.com) | 一个全球领先的移动及网络广告交易平台 |
 | Nippon Express | [https://www.nipponexpress.com](https://www.nipponexpress.com) | 一家日本物流和运输公司 |
 
-## ??
+## 说明
 
-- ???????? [https://awnav.com/ad-marketing/](https://awnav.com/ad-marketing/) ?????????
-- ??????????????? `????` ?????
-- ????????????????????????
+- 本文档内容来源于 [https://awnav.com/ad-marketing/](https://awnav.com/ad-marketing/) 当前导航数据导出。
+- 表格中的官网链接优先使用每个详情页里的访问官网地址。
+- 如果某条没有抓到官网地址，则回退到原始来源链接。
